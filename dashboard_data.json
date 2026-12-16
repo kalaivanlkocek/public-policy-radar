@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "system_name": "Public Policy & Regulatory Impact Radar",
+    "current_cycle_id": "2026-C01",
+    "generated_at_wib": "2026-12-16T14:44:51.085560+07:00",
+    "total_corpus_count": 0,
+    "exported_corpus_count": 0
+  },
+  "overall_summary": {
+    "total_records": 0,
+    "avg_sentiment_score": 0.0,
+    "sentiment_distribution": {},
+    "source_distribution": {},
+    "narrative_frame_distribution": {},
+    "urgency_distribution": {}
+  },
+  "metrics_by_cycle": {},
+  "metrics_by_cluster": {},
+  "latest_corpus": []
+}
