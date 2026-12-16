@@ -2,19 +2,970 @@
   "metadata": {
     "system_name": "Public Policy & Regulatory Impact Radar",
     "current_cycle_id": "2026-C01",
-    "generated_at_wib": "2026-12-16T23:27:45.532653+07:00",
-    "total_corpus_count": 0,
-    "exported_corpus_count": 0
+    "generated_at_wib": "2026-12-17T00:22:32.109671+07:00",
+    "total_corpus_count": 40,
+    "exported_corpus_count": 40
   },
   "overall_summary": {
-    "total_records": 0,
-    "avg_sentiment_score": 0.0,
-    "sentiment_distribution": {},
-    "source_distribution": {},
-    "narrative_frame_distribution": {},
-    "urgency_distribution": {}
+    "total_records": 40,
+    "avg_sentiment_score": 0.2463,
+    "sentiment_distribution": {
+      "Netral": 13,
+      "Negatif": 8,
+      "Positif": 19
+    },
+    "source_distribution": {
+      "Public": 10,
+      "Media": 30
+    },
+    "narrative_frame_distribution": {
+      "Kritik Implementasi": 8,
+      "Dukungan Inovasi": 12,
+      "Kepastian Hukum": 11,
+      "Beban Ekonomi": 3,
+      "Informasi Umum": 6
+    },
+    "urgency_distribution": {
+      "Rendah": 13,
+      "Tinggi": 11,
+      "Sedang": 16
+    }
   },
-  "metrics_by_cycle": {},
-  "metrics_by_cluster": {},
-  "latest_corpus": []
+  "metrics_by_cycle": {
+    "2026-C01": {
+      "total_records": 40,
+      "avg_sentiment_score": 0.2463,
+      "sentiment_distribution": {
+        "Netral": 13,
+        "Negatif": 8,
+        "Positif": 19
+      },
+      "source_distribution": {
+        "Public": 10,
+        "Media": 30
+      },
+      "narrative_frame_distribution": {
+        "Kritik Implementasi": 8,
+        "Dukungan Inovasi": 12,
+        "Kepastian Hukum": 11,
+        "Beban Ekonomi": 3,
+        "Informasi Umum": 6
+      },
+      "urgency_distribution": {
+        "Rendah": 13,
+        "Tinggi": 11,
+        "Sedang": 16
+      },
+      "clusters": {
+        "Ekonomi Digital & Teknologi": {
+          "total_records": 10,
+          "avg_sentiment_score": 0.48,
+          "sentiment_distribution": {
+            "Positif": 7,
+            "Netral": 2,
+            "Negatif": 1
+          },
+          "source_distribution": {
+            "Media": 10
+          },
+          "narrative_frame_distribution": {
+            "Dukungan Inovasi": 4,
+            "Kepastian Hukum": 4,
+            "Kritik Implementasi": 1,
+            "Informasi Umum": 1
+          },
+          "urgency_distribution": {
+            "Sedang": 5,
+            "Tinggi": 4,
+            "Rendah": 1
+          }
+        },
+        "Energi, Pertambangan & Lingkungan": {
+          "total_records": 10,
+          "avg_sentiment_score": 0.24,
+          "sentiment_distribution": {
+            "Negatif": 2,
+            "Positif": 5,
+            "Netral": 3
+          },
+          "source_distribution": {
+            "Media": 10
+          },
+          "narrative_frame_distribution": {
+            "Kritik Implementasi": 1,
+            "Dukungan Inovasi": 4,
+            "Kepastian Hukum": 4,
+            "Beban Ekonomi": 1
+          },
+          "urgency_distribution": {
+            "Tinggi": 3,
+            "Rendah": 4,
+            "Sedang": 3
+          }
+        },
+        "Fiskal, Ketenagakerjaan & Daya Beli": {
+          "total_records": 5,
+          "avg_sentiment_score": -0.25,
+          "sentiment_distribution": {
+            "Negatif": 3,
+            "Netral": 1,
+            "Positif": 1
+          },
+          "source_distribution": {
+            "Public": 5
+          },
+          "narrative_frame_distribution": {
+            "Informasi Umum": 3,
+            "Kritik Implementasi": 2
+          },
+          "urgency_distribution": {
+            "Rendah": 3,
+            "Tinggi": 1,
+            "Sedang": 1
+          }
+        },
+        "Pendidikan, Riset & Anggaran": {
+          "total_records": 15,
+          "avg_sentiment_score": 0.26,
+          "sentiment_distribution": {
+            "Netral": 7,
+            "Positif": 6,
+            "Negatif": 2
+          },
+          "source_distribution": {
+            "Public": 5,
+            "Media": 10
+          },
+          "narrative_frame_distribution": {
+            "Kritik Implementasi": 4,
+            "Dukungan Inovasi": 4,
+            "Kepastian Hukum": 3,
+            "Beban Ekonomi": 2,
+            "Informasi Umum": 2
+          },
+          "urgency_distribution": {
+            "Rendah": 5,
+            "Sedang": 7,
+            "Tinggi": 3
+          }
+        }
+      }
+    }
+  },
+  "metrics_by_cluster": {
+    "Ekonomi Digital & Teknologi": {
+      "total_records": 10,
+      "avg_sentiment_score": 0.48,
+      "sentiment_distribution": {
+        "Positif": 7,
+        "Netral": 2,
+        "Negatif": 1
+      },
+      "source_distribution": {
+        "Media": 10
+      },
+      "narrative_frame_distribution": {
+        "Dukungan Inovasi": 4,
+        "Kepastian Hukum": 4,
+        "Kritik Implementasi": 1,
+        "Informasi Umum": 1
+      },
+      "urgency_distribution": {
+        "Sedang": 5,
+        "Tinggi": 4,
+        "Rendah": 1
+      }
+    },
+    "Energi, Pertambangan & Lingkungan": {
+      "total_records": 10,
+      "avg_sentiment_score": 0.24,
+      "sentiment_distribution": {
+        "Negatif": 2,
+        "Positif": 5,
+        "Netral": 3
+      },
+      "source_distribution": {
+        "Media": 10
+      },
+      "narrative_frame_distribution": {
+        "Kritik Implementasi": 1,
+        "Dukungan Inovasi": 4,
+        "Kepastian Hukum": 4,
+        "Beban Ekonomi": 1
+      },
+      "urgency_distribution": {
+        "Tinggi": 3,
+        "Rendah": 4,
+        "Sedang": 3
+      }
+    },
+    "Fiskal, Ketenagakerjaan & Daya Beli": {
+      "total_records": 5,
+      "avg_sentiment_score": -0.25,
+      "sentiment_distribution": {
+        "Negatif": 3,
+        "Netral": 1,
+        "Positif": 1
+      },
+      "source_distribution": {
+        "Public": 5
+      },
+      "narrative_frame_distribution": {
+        "Informasi Umum": 3,
+        "Kritik Implementasi": 2
+      },
+      "urgency_distribution": {
+        "Rendah": 3,
+        "Tinggi": 1,
+        "Sedang": 1
+      }
+    },
+    "Pendidikan, Riset & Anggaran": {
+      "total_records": 15,
+      "avg_sentiment_score": 0.26,
+      "sentiment_distribution": {
+        "Netral": 7,
+        "Positif": 6,
+        "Negatif": 2
+      },
+      "source_distribution": {
+        "Public": 5,
+        "Media": 10
+      },
+      "narrative_frame_distribution": {
+        "Kritik Implementasi": 4,
+        "Dukungan Inovasi": 4,
+        "Kepastian Hukum": 3,
+        "Beban Ekonomi": 2,
+        "Informasi Umum": 2
+      },
+      "urgency_distribution": {
+        "Rendah": 5,
+        "Sedang": 7,
+        "Tinggi": 3
+      }
+    }
+  },
+  "latest_corpus": [
+    {
+      "id": 40,
+      "item_hash": "4c929105f173b39eb6c68ab80239f84ee1f7f81a0071e4fd62f0450a1e797028",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Pak Guru Wali (Q98o73DTjIs)",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Bang kalo scan pake aplikasi camscanner boleh ga bang",
+      "source_url": "https://www.youtube.com/watch?v=Q98o73DTjIs",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-16T16:19:42+00:00"
+    },
+    {
+      "id": 25,
+      "item_hash": "9873f31a508309bdf6cb22813569f2408e980a5660264f9bb90304a148353fdc",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Katadata.co.id",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Warga Ciwandan Lawan Polusi, Standar Emisi RI-Korsel Disorot - Katadata.co.id",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWlnQ2pBVlNxMGFVNWV4ZTBJSURuVkxsVk9Jb0FXTjFJMlBoVjZ6SmZMYXhxSFVBM3FQeUgxa0UzSkF0LTFfWEttWmtRWDUtYTdseENHNElrVVVleGRBQWViVXpBU2s2ME9fQm93UC1pZEdEODlnS2pVNFA2NkdQUzh3N09vak9wX0NVcmh4MVRjdU1WOHUtakN3MElVbXVwb3BuRGo5MGxFZVEyVUVN0gG0AUFVX3lxTE5GS3ZHckVZc1hSbWt4MmROSlZFQ0E2N3V5UHdBRTgzVk1QVjAxZEJwaE1JZjZKVzN1c0hER0s5WEFBMVlxcFlTcXRLQzhfQzhHNkpfWW5JTUxQRnBUNlljOXVqbHFZM0R0bFVvOGM2SVBzUmpGV25jVTdyeWpBUkllSWVEb1hIMnZuNnA0bFQwWXU5YWpuNWJoZ0pMT0hRQ0NhM1otNGQ2U2VKNVFJOGhnaXRHQw?oc=5",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.65,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-16T16:16:00+00:00"
+    },
+    {
+      "id": 2,
+      "item_hash": "07a2f534b1b21015bbca79554fe96f186254dd62a0893d943c344e92cd12c0f0",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kementerian Komunikasi dan Digital",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "PP TUNAS Jadi Rujukan, Indonesia dan Malaysia Perkuat Pelindungan Anak di Ruang Digital - Kementerian Komunikasi dan Digital",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUlNBWUVEdElidm44VmpzQWtCbFowWXFnTm1BWkNNLVhGdnBTQlhUNkZaVW5UazM3QWhLT3Mzd25qS0dvcHhtWVVBV0lwR0tIX09iR1doTUppZTlHTUxjZlQ2dkJ5ckdmaXFFd0oyWkFqdU9JeS1CQUg2XzEyNTEzaTRoMUZ1RS10dmdlQXdnR1RoTzNQQzFtTkpXR1RRU2dsNmhUQ05LNlJRSDVMbExLb3BfZnhVbGczd2xxazRGN2tvbEJ2dkMtYldyLTRKc0ZfUkk4WQ?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.85,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "id": 30,
+      "item_hash": "40daebd51451f334a008dc3f6f2cf5a3a70235594b32b35b517aefaa551b5a07",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "PT Suara Dewata Media",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Revitalisasi Sekolah 2027 dan Komitmen Mengurangi Kesenjangan Pendidikan Nasional - PT Suara Dewata Media",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFJ3dzdNMXJaelBrSFZWczZSXzZZeldxelFZWUlmeG42SmJVbExEbEwtbV96emNBcUZvY2JGay1rZWNZN3o2UGZJQnJ3c2hBZE9CcHhfMnkyTGpqdWNkcl9rQW04dkd0SzlFUnVMQmJGOHBxZ2pOT1J5YlY1ODByWFFJN3ctU2o4RmxLQ2RrUVRINFpUeGhfWDlXNWoyTUdlakpGY1h2V3U1WDJFZHlFdTJ2RjFva3RnYjJnMDF3THF4cUNoY1Vzbg?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.7,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-16T07:42:16+00:00"
+    },
+    {
+      "id": 4,
+      "item_hash": "e6351132e6db6c4116bc360889d1feb27dc3c7bc048ac3070e20a739653fef8e",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "IDNFinancials",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Komdigi: Pemanfaatan AI di keuangan syariah butuh regulasi ketat - IDNFinancials",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkowUlV4cXZkVlU4V3VRWU9fWEtiMkE3UlhqcXlfY0ptQUJ3NVNJc1hoMVI5NEFkenZKNDhhZG55SVhiak4zaktzZjFBQXI2eHRfOWhLQVk4ZDAtZnVUcnVkOTh6Qmx5NGc1a0s0VEpUNWN3UEVWcV9LanVzNTdseGpyWnFLVTFocUhhV1RpNWJFOXFORHQ0Q01pWEFmdUNOc28wV1VYdE1ZV1U?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-16T05:50:00+00:00"
+    },
+    {
+      "id": 37,
+      "item_hash": "fd1a96e32f83473debcfa5ac0f8d8255d53ca67b529189c79ee625d79f678485",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Pak Guru Wali (Q98o73DTjIs)",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Bang, TTD sebelum membubuhkan e-meterai nya itu pakai aplikasi pdf sign apa gimana?",
+      "source_url": "https://www.youtube.com/watch?v=Q98o73DTjIs",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-16T03:27:00+00:00"
+    },
+    {
+      "id": 11,
+      "item_hash": "7deb87148f6338d673be6146f64218eae93075ab3b2b752d9a50ce24775a3224",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "CNBC Indonesia",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Jakarta Hutan Kabel, Bos Internet Usul Cara Biar Rapi - CNBC Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVJCMnQ3RldlRzQydkd0SGVsWVhyWDh6RVVSRWczUFVGVElEZHkxVzJuY01teXYtOW5zUm1SeVgwTjZ1aUtxSjBEdkY2S1YxZ19LdTVrV0U1MVplTlA5aGRseEk5eFhsQ0MzWTFfampqckVobFJpbUVZdHpiTjNGbUtwVzQ4bE1BSHB2TzM2R2VORXA5MUNRbk5aMGcxamlTb2RWQkhXOEU3YW42MHE1S1l3?oc=5",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.4,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-16T02:10:00+00:00"
+    },
+    {
+      "id": 41,
+      "item_hash": "4276cc9acdf9d91d63c8b18869c15b5524a07a7edb931aacd329015b5cedb612",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Pak Guru Wali (Q98o73DTjIs)",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "bang kalau TTD elektroniknya langsung dr pdf aman kah?",
+      "source_url": "https://www.youtube.com/watch?v=Q98o73DTjIs",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-15T18:01:09+00:00"
+    },
+    {
+      "id": 22,
+      "item_hash": "7b3725d6680ba01d1974a771f20f1dc9c8eea6f2e1769c57458c6145d6b6c73d",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "TIMES Indonesia",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Apa Itu PLTS Terapung dan Power Purchase Agreement? Bagaimana Keduanya Dukung Transisi Energi? - TIMES Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdHNVQUpVaWRnVXZ1TEp4dzRvOGdRV3duS21rWXJ4aEFYYmxvcFNjUjREV1dENnlHbTZwdmNxcHZVMlBtN19RTjVyTEUtaEI5LVB6Z1I2TDR2NGczU3BqdDBhYkhfNXpkVDd1NW1Cb19FaDZIUkhQQktDMUU3TzlCblJ1Z1J5NHRucmxuUjlfdmpDS0dEZkY1dHZ0cWc3Um5Pd2EzVU9mVTU0XzVFR1dHbUpIYWF2ZzF2NEV5S01GSFRBY0hYdFFjVFdyMVVkZmpnT1E?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.8,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-15T13:48:00+00:00"
+    },
+    {
+      "id": 21,
+      "item_hash": "8cbe326cceac61d663089fa07194ad706293decb8197a7ae9b8c5960737fb601",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Media Nikel Indonesia",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Ekosistem Baterai Perkuat Hilirisasi Nikel - Media Nikel Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oYzE1SnF0c2hXd2p2MVItLUVIOWFyUm5MdE93enFYUGhodlE2ZWNYRURsd0xydTdNaTJPN2ltWFEyZW45QmZldXdXQVpmUlg2eC1OeWsyWlVDNjM1bzZLZ3JjbFR4T1Y1S2NMVU5zLVg0MFRVZmNjeVpuT2tGR0U?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.7,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-15T12:46:01+00:00"
+    },
+    {
+      "id": 29,
+      "item_hash": "7e0d82e99701054ed2b8a34dbd798786a26245d3bb158d037b21723070f9f34c",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kompasiana.com",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Anggaran Pendidikan 20 Persen, tetapi Sekolah Masih Sering Mencari Napas: Halaman 6 - Kompasiana.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTFYxOEFpXzFFSFpiUEh3bS1tbGlhazVHVlFHdG9LVkVQV3FRUmF0RzVwVHFWV1d2c0RsZWdmSXAyUzdIWkwwd2NCTl94NFNJV0Y1c2N4Y1JLbl9KbWxERzA5djdobWhPSTh3TzhpZm9BRldYaTV5NGlES0tVZERxdm9TQ0tfbUcycm15X0s2czQ5UjdJV3lrTWc0VEVHVlpRbUNnLUtyN1FwVkRjeVZUcUMtdWhKYUlERXRVTUh5ZTRHZE1FVnpKTmIwMGFVUHhxWW5Qd2IzbjVqZ0RFdF9tQ2R4Zw?oc=5",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.7,
+      "narrative_frame": "Beban Ekonomi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-15T11:41:15+00:00"
+    },
+    {
+      "id": 18,
+      "item_hash": "fa0b9fb001abfd8f00782b8b14f22bc41a33ec0690e574ae39129b6fb1d3c97b",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Fraksi Partai Golkar",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Karmila Sari Dorong Penguatan Regulasi untuk Lindungi Pekerja Perempuan dari Kekerasan dan Pelecehan - Fraksi Partai Golkar",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZU8wNmNTNGtnSjRybkxjU3JwUEtKVTkzV2RRc0ozRVVOVDctdDVlUlVHSFRYaHVxY2RvMFhaVDdON1NxaXdSNUZpUjRfUnRsblZib1JKYWRIYzd2cW1nNkZZY0VmNjVjV0NMalBZNzA0WmI0cnR2aFlRWFdhdmtSR2taR05aeWVPbGFKb0k3aWpaZGJ4a2h4SW1OVG9KUVRYT1JrcVhkenFZQ2k3OUVFeTEtOGxDbzdPWkZORmFBYTZSck1ZM2J5bGYxSWJfcnpQOHFmZTVn?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.6,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-15T08:55:50+00:00"
+    },
+    {
+      "id": 23,
+      "item_hash": "b137a8a295a9d7e9883dbe39405beddf737021e01404c00811da750268ba2805",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "BPOK APNI",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "APNI Usulkan Lima Langkah Penetapan RKAB 2027, Kuota Nikel Harus Berbasis Kinerja — Berita APNI - BPOK APNI",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVFkZnIta2ozRUh5aGU5Wkl0RXZNS3N5M0pobVFXX0o0SXZYdHVhb3RrOXhEMnUwM2ZyNVBBNVF3QTFOSWZZaE9YZlFaMjZZOERvZHdud21aRFRraFl1QmtZdVhVNmtLWTJUVDdLOUg0c3VOdEN1dzhMdzk1a3doc2VnRjVCY0JLcGtIOWxfZENEd2JyWXYzcTNJM3ByTGR0WHJn?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.1,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-15T08:03:31+00:00"
+    },
+    {
+      "id": 17,
+      "item_hash": "a4fe93ba47de3fa98277dd003be673e7e80500493930e5af9edf69acb9778128",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Media Nikel Indonesia",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Perusahaan Dilarang Lakukan Eksplorasi di Luar IUP - Media Nikel Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2t1UFlDeFFPMVBqc1U5RGtEdnRaYkVhR2xHam1Bdk83eUtyYlJINTEwa01xS05nM2k3Ukp1TVBlQmJzeEtLZlNyQlhPTk5uQmYwZzBsU1M2WklfdWVyUGczRVhWT1I5V1VqX0hhc09OUUV0SEo1WnhiV19EcWNackdsVm1NX082SVE?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-15T06:55:32+00:00"
+    },
+    {
+      "id": 39,
+      "item_hash": "2a042b9c97cefb2053d66d3b649e49b0a68ddb07234e7c928308d17b43e68786",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Pak Guru Wali (Q98o73DTjIs)",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Pak, kalau pada materai fisik/tempel kode seri nya ada bagian yang tertutup karena pantulan hologram saat di scan itu aman tidak ya? atau memang harus terlihat semua kode seri nya",
+      "source_url": "https://www.youtube.com/watch?v=Q98o73DTjIs",
+      "sentiment": "Netral",
+      "sentiment_score": -0.1,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-15T03:01:13+00:00"
+    },
+    {
+      "id": 36,
+      "item_hash": "c572218636958835907a1e92ed20d766fa782ea08bdad3f14720e8558ce92f73",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "ANTARA News Gorontalo",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Kemendikdasmen sinergi PFI perkuat kualitas dan pemerataan pendidikan - ANTARA News Gorontalo",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1NxdEZmam1QVUVsNjcyQUlOSjdYSTVWSzRncUpLMEh5OVpvQk1fTFRCUTNWNE44RWxDcWU4dUlzaE1SWFlPaHRMT3M0OU9ZN2I0NlQ2UEtDMkt0M21PYTl0ejI1bjljRVVEbzdaZ3VNeTFaYmgtT3AxWWlRNW5CbUtBeTNfZjA4SWg2OVdYSmVnUVBQdW5semxJQ0U2VGVNMEJNQmpDWTlkak1tNmNoTnhDQXpmam_SAbwBQVVfeXFMTlFXQ1lNRjNzVkthenFhWTBSTW0zaEZLQjJJM1llUzlmd3c5LXYxZENpVjdVNTRGNDl4ellJYWxjNm5la2RyM1pQNzZEZWIxdmZhZXQ2ZnZtd25ycllYVUFvaUFBalZsV1pOOGpSd1g1TVpWc0NzeFo2aExQTFRDWkpBTHluRng1RUN4LTRDWks1Zndac1ZQVTB5RmYxQVBGbmlNSFVmbE1fbnk0YzczYXBWNXp4dGVPYmI1aVo?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.8,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-15T01:56:44+00:00"
+    },
+    {
+      "id": 35,
+      "item_hash": "2f1323b2960a2c5a8c07bd7ae8685b596aaf36182e579de18dbf4f58eca7195d",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Liputan6.com",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Suahasil Pastikan Tunjangan Profesi Guru Cair Desember 2026 - Liputan6.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUHB5TVJFdnVLaERDUnlLc21RLTc2ejhrSjIwZXotSlFFYXBkV2tsV3UybW92eV8yZ2JmazlNMExhcFFuT0w1dlllOFIxdjRTSXQtamdZTVB5bU51RWxPVEpZSzJjcXNfTE0wdXpjdzNPVEpZbHQtX0tjV0tGekRjcG9jdmRSYjVEYTNyaHVsZmVpekJ1X3ZoSXBfdS16ckdQanFKRVFvNNIBnAFBVV95cUxOSl9MWFBCUzk1eF9ZV2U3NXI3eTVfUDU1MHE2UV82Nl9HM3pMYWtxeTFESlZ1NzJrQktMRVBuWWFvb0duN2RBVlB1a1U2bzMxSFpxZExwWmJ4WW1MYVNRZXBZdUR3N0NsRmpPM3Y4cmdwMnJFV0xYbmJ3cHRjZ1NIWVpsZUJGNDB4UGx0LVNHdG5ZUV9QZlhuc2UtZEs?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.9,
+      "narrative_frame": "Beban Ekonomi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-15T00:40:03+00:00"
+    },
+    {
+      "id": 19,
+      "item_hash": "97b5e4a8fd53913c6ec471c817d62111d9d375981fa67ed90d154344b3122662",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Inilah.com",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Hilirisasi untuk Siapa? - Inilah.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BNlBTTWMwWGxZSVJIaF9iTVVZVjRFajdIbTZYVUlqb1B5amtxUzFFc2RXcjM5MGFiclRYd0RsZWpCM0tCSkxxbXlVa1huMVhjTGR2M05INWo?oc=5",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.4,
+      "narrative_frame": "Beban Ekonomi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-14T23:06:00+00:00"
+    },
+    {
+      "id": 31,
+      "item_hash": "df682cb05cc03a23282eb2a24520ad5548b28605b71eec1e682e126288e7706a",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Fraksi PKS",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Nasib Pendidikan Pascakerusuhan Papua, Ledia Usulkan Sekolah Layanan Khusus - Fraksi PKS",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbk1Sd0hwLXRTbzd1WWl5cG4zaXdxeXRfaDNYOFNPSHhwQnJSeEZidWM3Zi1TdFJ5ekxtWEJYU1NoVkNTZ0Uwd25yUk9fMkhkTWU3U3JZQjljU2VqU2Q4RmhlQ200SXVaYlczbTFucTN2ZHE2TVRFM3M5dzF6dm42Umd4Q1FFYUJQNXo0MUMwS2NtT0RraGFFaUdOR2dNczJEVHNHWGFYczkwbllx?oc=5",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.5,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-14T11:18:28+00:00"
+    },
+    {
+      "id": 7,
+      "item_hash": "50505e6b1861c8d0de066593b3a784e54ac36eae39a2e29593157d812aa5789e",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "GoNews.co",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Kementerian Komdigi Kawal Kepatuhan Platform Digital, 28 Juta Akun Anak Diblokir Lewat PP TUNAS - GoNews.co",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTGtpNk9LeVdZRXhuTUg0aFBvbFVIRTVtQ2pjQVhfN2JSOXN4VFdnZUd6czVkUG0tZVE1Ry1EMDBMQVNEWVhaejVPWHNJWkdLbHB5TEIweGJwTHBxNDQyRWp3Xzh1SVZCb0JHSEQ0d0JVNFQ3azV6U1dNQ3Q3UHdNUFpNY01VMjFabkFvUzlzVk1LX05nU21XYTBaZlVaQU9nZFg5UlpMYkxWelVaaHIwY1M2cVZpVHltNFJyN1dJU2cwM2xiR2h1dlRsdDgzOHljZWRPeng3MA?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.8,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-14T08:47:00+00:00"
+    },
+    {
+      "id": 34,
+      "item_hash": "5711c619646ec0c3e72d200453d3b422c8f891f540347edcab12e836c47ed0c3",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "borneonews",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Belanja Pendidikan Capai Rp728,3 Triliun hingga November 2026 - borneonews",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFVDWU1KYzA4SXdoeDYzajFpcjRqLUVDRnQwbUltc0RZeWhCOXhiZkY4TDNfR2dmMXdxZXJ6bEpLaEx5UDlUVkFIck80dWhDMmlRdlhZMEg2VVJxcm96RjBfU1FWVmF5RThaT3NSUVk3Y2l0VzdnaDNsbEpqSEsyTmJCQWl2S1JQOGw3ODkxc3l0a0M1ODg2dDF0dzR3ZXVvU096Tg?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.1,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-14T07:10:00+00:00"
+    },
+    {
+      "id": 10,
+      "item_hash": "ccbce5a7bc34c9c6663b0dc340dc0cf2ad652ca342be9a7da0f38d7a0b5f22c1",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "شبكة تواصل الإخبارية",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Komdigi Perkuat Tata Kelola AI dan Keselamatan Komunikasi Udara - شبكة تواصل الإخبارية",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xSzIyZVlZQWVyd2taXzBHb0JGQUExYlRGN0ZNT0s5LUdQUUJxMWhJLXRSeUJJRE5JTHFXT3JMdEw3R1FZcXlrT0pBdE1JUzNGcHBZ?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.6,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-14T06:22:46+00:00"
+    },
+    {
+      "id": 33,
+      "item_hash": "6ccb2e778784a6d27625a483f2f94691135839cd5c0e91a55c13ddbbb21e6765",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "eduinsights.id",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Kemendikdasmen Targetkan Revitalisasi 100 Ribu Sekolah pada 2027, Daerah 3T dan Rusak Berat Jadi Prioritas - eduinsights.id",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0lCdmFWbVZqSGNKRFZxZnRXdkRyTDB6YWxnaUgxaWlUR01WSzVFWEtZYTExUEFmc3VaQTJBODllYmR2QTJVUy1HMzFCbVd3VUx5R19hRUhHOFlEbk50WEpXS1Y2SDkxUXB4ampjWTdfb3ZaSHdlSGdMTWtTWWoyVFUtSjBWckFmdjdveFlyaVNxMVNfd2c3WUpiZHZqSEZ3elRZSkJ2RDBsdDZQNjF6T2FTMUl0X2dCd3VIVnNORmQwbzltUHhhZA?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.8,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-14T00:51:08+00:00"
+    },
+    {
+      "id": 5,
+      "item_hash": "b74eb28430ae21ec022f8da90bce52c8900b35df805d1a2f3b280faf1929e9b0",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Majalah ICT",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Kaleidoskop Digital Indonesia 2026 – Februari: AI Mulai Diatur, Transaksi Digital Melaju, dan Perlindungan Konsumen Jadi Agenda Mendesak - Majalah ICT",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLTlwRkhJUXRZVjNFLWh6U3NNVjRSZ3J0OUFEYlZybEVsc2pqdVg0VkpZeGV1cEVtMVU0cGFwSWpHcmhBeXFVX2tTYXVhdEJvNHYxYXhULWpUcGN4UlIwSmxWZHBWZFpxcVRLN2VfbGZxOWlfSXBoVWNfUWprWUhQcm1lZEFlWEloNzl4QW9Oc1pQM05keUJfY1BSZDBsOGNFRUhWWmhMVGxESURpbEpRRFcyLWdMRHViOXlCdGR1aVA5NDNPS25fTXlvZW9ibl9JOVNxdWk4UWxKcHRSQUU4bVUtN1Y4NTcwVlZHSDluMzA?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.1,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-13T21:45:00+00:00"
+    },
+    {
+      "id": 38,
+      "item_hash": "7a2ab4245689ddf9df0c3f35aa121b84b18a7b7190ce389befff617d395772b8",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Pak Guru Wali (Q98o73DTjIs)",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Izin tanya pak Bagaimana tentang surat lamaran dan penyataan untuk kita yang mendaftar guru pak, soalnya kita tidak dibawah naungan yayasan. Apakah kita hilangkan dalam surat lamaran dan penyataan pak terkait dengan surat izin yayasan pak?",
+      "source_url": "https://www.youtube.com/watch?v=Q98o73DTjIs",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-13T13:23:31+00:00"
+    },
+    {
+      "id": 27,
+      "item_hash": "435432e7035012c14ef98b2e788c55374d5adfed0618341ce17a598c401f4fcd",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kemendikdasmen",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Press Release: Pemulihan Pendidikan Pascabencana, Kemendikdasmen Revitalisasi Sekolah dan Latih 90.962 Guru - Kemendikdasmen",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWG1QRnl6VVk3Y2dXODFxZEdQSVdiM0U5VEFUM3VlYzd4NWEzMm0wX05tTVZ1V3hIZFhMMGJHclBuVmRaWXhIQUhJM1FqX2FkOFM1dUU2M0laTmFHdHhHSFVBWWhuTU5Vck02eHB1dHE3dV9TTVg3R3EtSUlHYjlza1M0eW9uX015OVRBM0VWd19BTXF4MEZCRl9uRmUxTEltQzBUbkpISFhhenpEQjdsemdrOEJCQXJkZnlzNjUtWUllZjFtRWRiSE9wUnBJWE05TmVHVkhDTmQ?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.85,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-13T02:19:41+00:00"
+    },
+    {
+      "id": 13,
+      "item_hash": "052b7bbc71692e88c683b118270598aef8066b307f4934f79a41159b8dd86293",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Edgar Tutorial (3JbQ4WbLmwc)",
+      "policy_cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "raw_text": "Punyaku pas di cek, katanya NIK yang anda masukan belum di tetapkan sebagai calon penerima bsu, Apakah itu Uda pasti gadapat ya bang😢",
+      "source_url": "https://www.youtube.com/watch?v=3JbQ4WbLmwc",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.3,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "published_at": "2026-12-12T20:08:27+00:00"
+    },
+    {
+      "id": 32,
+      "item_hash": "638f3eb02b61f1d2aba2691a5865082e0012c1d2e9f4d4f96745e2e77ce38d98",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kemendikdasmen",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Kemendikdasmen dan KACES Perkuat Kolaborasi Pengembangan Pendidikan melalui Seni dan Budaya - Kemendikdasmen",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYktIS0VoN3dINlpuT29FSm1VdUpISHV4TFdvRnlWbEVyZXNxNFpWc05ZaHVQb0Q1NVhVUWkzalpDZTVjQ3NkSVZoXzY5Mk80YXZDX1VzcFVDWDNLV05VXzJpSnExSmY3ZEk2bE1wbEM2cERXX2ZYYVVMZ21Gb3UxUmN1SnIxWncyeDV4TzdHNWthbnFuMUM0ZzlMSWM1WHZ2YlZxd3RYNlY1NTlJc0NITklPMUNpTFJUOTQySTJDX2hkM2hHd1hYSDNFWHV5UExKSGxDZjBmb2Nqdw?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.85,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-12T10:50:13+00:00"
+    },
+    {
+      "id": 16,
+      "item_hash": "a0e6237eca8639d9d17814180a892e70b44834f5c07a4c1634a0ba20871a93ef",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Edgar Tutorial (3JbQ4WbLmwc)",
+      "policy_cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "raw_text": "BSU itu ngk teliti apa kayakmana yg lain dapat masa ada yg tidak dapat udah bantuannya ngk Seberapa tapi kebijakannya amburadul.,",
+      "source_url": "https://www.youtube.com/watch?v=3JbQ4WbLmwc",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.8,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "published_at": "2026-12-12T10:48:57+00:00"
+    },
+    {
+      "id": 28,
+      "item_hash": "02ecc28cd76c028294cc06605964d458c6267fe8166b410dec98f523bdcf4772",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Instagram",
+      "policy_cluster": "Pendidikan, Riset & Anggaran",
+      "raw_text": "Pemerintah mulai mempersiapkan perpindahan status kepegawaian guru di Medan dari PPK jadi pegawai Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen). - Instagram",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UOTg4S3dWdkxQU3JKSktoRVdRcnhIM1BVNlpxNTBmdTA5azY2dW41dzlBeV9ZZjlvc0VVQzFPZjM5c1ZEQzNPVmdDTzhWeWdoVEE?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": 0.2,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Pendidikan, Riset & Anggaran",
+      "published_at": "2026-12-12T08:32:10+00:00"
+    },
+    {
+      "id": 8,
+      "item_hash": "6fcec25a73c77d89ee3c9672da62dfe14bea0529a167f22d12f06436098a12f6",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "SWA.co.id",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Kepastian Regulasi Jadi Kunci Percepatan Investasi Data Center, Kapasitasnya Diproyeksikan Capai 3 GW di 2030 - SWA.co.id",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWY2NnJSSjNrWWxLM0RuS0hVTGNmYWJnaWNSTDVGS3ExN3JESmh2dDVGZHZpSnZDcEVhT3VoUnRZMXA2aVdzNy1WMlJoa2Z1RGdNLTlkU1J0NGtvSkV6ZjRLSVVtWnNNM19DVmlrbVJzWUpyMUJUOU5VdC1QTFhPVk9adzBTNjd1enZ4Y1dUTzBXMDFjQjlCMG9UX2NtSktCVjlBUXQyeUVBT1UyN1NLWF9rbHVFeUpyUzIyak9ReDIxTFJtVWY0NV9acE56OFktNTdRSg?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.7,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-12T04:00:00+00:00"
+    },
+    {
+      "id": 20,
+      "item_hash": "b793e4bb73c25cb8b8bfeb9c095dcc7332232df709d855cd538fd7a36b9654b8",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "kontan.co.id",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Kadin Desak Pemerintah Benahi Pasokan Energi dan Kepastian Investasi Industri - kontan.co.id",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRk9ycEsxMVNibmNSU2JYSVJtMkRXa3VPVE5aNXgtWjRKTU1QaXhoSHdoOTFBZGJrbGZOZ19SQ0lVTVphbk5ncG1RdVpwdXlmcDM1QllEZmdFS20wVDhHVmQ0STFuZWFNLVhqX3lQenplOU1kYWpyU3VfSFRYVkhLR2hIcDRneWFJVTNBQUxleF9QMkVYVFJtSEozM0pBVWhkUzRnam1QYWoyS0hCa3BjN2dR0gGrAUFVX3lxTE5qaW9SeFRTc0RYQWVvOFRkLXAwaWNHVzEtbEdheExCQ0wtYlFxQWhrdS1leVhIc1huVzdCRzZNeVJvRnJ1Smw1SEhsZ3dJNlV1VWVrSWxvQmw1NEN0dml5WlcwMGRDNmN1ZGZ1dHNHNkwwYXMwS1pQZXRkcFNQUlhGUGtRTDFDcEVjOHhwcmZ1VkRLalBsT0VBRVRDalI4WVRFSW9jSGROeFJFdw?oc=5",
+      "sentiment": "Netral",
+      "sentiment_score": -0.1,
+      "narrative_frame": "Kepastian Hukum",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-11T23:45:58+00:00"
+    },
+    {
+      "id": 9,
+      "item_hash": "11d2d38138a8a3060058bf8f3d0fbc583d9bdb3ab651bcd1e87c4e330d5ec057",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "jambiprima.com",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Kolaborasi Efektif: Kunci Sukses Komunikasi Publik di Era Digital - jambiprima.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNenNBaVc1Zzg4Q2pyX0NXU0hMejVJWVdTbEpUcmN0VE54UmxSbUdlY01IMlk3Q1NOTFQ1c256SjhvNzBCcjQtdV9aajIwYmdjYUJLVW1VM1VxTmY1dXBpOWlnOGNWVWZZV2pSV08wNzRHb0EwdHJ2VjlOdndZNkN4bjVncWlCVVJXbDRBVHh4RXRub1pJdWV5ZHhDcTF5clVOZ0FHbnQzckw3Q3dFY2hn?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.75,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-11T14:25:26+00:00"
+    },
+    {
+      "id": 3,
+      "item_hash": "bb20caad2103f7e9585c58a51fbb91e70d076b48b2ccf97eb989edbd170d1f29",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "CNN Indonesia",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Jaga Ruang Digital, Komdigi Perkuat Literasi dan Kolaborasi - CNN Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTUzUXpZVXdjY1BydzYyQ2RndkNSQ0ZIT0l3S1dPUEo0R2k5Z09HMWk0VmN1bEpSUjBLdi11b1ZsVXBvUnJyRlVOSF9iUE80dFFSQ1dwWmlGOWpobnl0elhnNXVXeE9ZeVdkRkx6Qnoxbkh2R1Vwc09KT0lOM0F2NUpGeFIxN3BIS2xOdFVldGdQVGFTQUE1cV9aYU9zWWVTcXBEX0dBTFZUOW1Fb1puVEU5UmlJSXUzWUZMTXBIYnFtQQ?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.75,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-11T13:25:03+00:00"
+    },
+    {
+      "id": 14,
+      "item_hash": "104fffcb91b3ce4311f581575a95087f74b1588c0a9fa64330424d686d2bcb8b",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Edgar Tutorial (3JbQ4WbLmwc)",
+      "policy_cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "raw_text": "Orang masih berlangsung di TF sampe tggl 14 kok....pada panik sabar.... Tmn saya jg blm...bro...",
+      "source_url": "https://www.youtube.com/watch?v=3JbQ4WbLmwc",
+      "sentiment": "Netral",
+      "sentiment_score": 0.0,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "published_at": "2026-12-11T13:03:51+00:00"
+    },
+    {
+      "id": 15,
+      "item_hash": "17f7ca8c2b7bd0951b9c23e4e07726176b2d0f00932107f3f8e83d5eea7313dd",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Edgar Tutorial (3JbQ4WbLmwc)",
+      "policy_cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "raw_text": "Intinya bertahap harus sabar",
+      "source_url": "https://www.youtube.com/watch?v=3JbQ4WbLmwc",
+      "sentiment": "Positif",
+      "sentiment_score": 0.3,
+      "narrative_frame": "Informasi Umum",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "published_at": "2026-12-11T11:25:27+00:00"
+    },
+    {
+      "id": 12,
+      "item_hash": "2f2ae974488ba1d5677192d1d8eb4e1e0e58e1cb183deebc38a7386226c8f71d",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Public",
+      "source_name": "Edgar Tutorial (3JbQ4WbLmwc)",
+      "policy_cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "raw_text": "Bener kang yang baru terdaftar di BPJS ketenagakerjaan udah dapat bsu giliran yang udah lama malah ngga dapet. Mungkin belum rezekinya",
+      "source_url": "https://www.youtube.com/watch?v=3JbQ4WbLmwc",
+      "sentiment": "Negatif",
+      "sentiment_score": -0.45,
+      "narrative_frame": "Kritik Implementasi",
+      "urgency_level": "Sedang",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Fiskal, Ketenagakerjaan & Daya Beli",
+      "published_at": "2026-12-11T04:35:03+00:00"
+    },
+    {
+      "id": 24,
+      "item_hash": "51650019b6048a63aaa37c73ad64666fc2e7b62e480fbe3d220ff1f13ed5fd14",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Media Nikel Indonesia",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Penggunaan Mobil Listrik Bisa Hemat BBM Hingga 300 Juta Liter - Media Nikel Indonesia",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcTg0OFhpbjdBU2VaNU52bHN3ajdERnlVcU1YRnlDSHJmWDZtZ2VYUHhXOGFWVHA1ZmZPNHd4Wkt1ZVRRRnF5MXJ5Q05MUmdLdXBuR1JmNWhnYUNKSko5YXduNlpZMW5aNE5HUmtydnhTcDBpYzE4dXdBajFxQk1nblJ3aGZlMElseWxOUEpOX2VGRmJHN0I4Yg?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.75,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-11T04:32:05+00:00"
+    },
+    {
+      "id": 6,
+      "item_hash": "24b09bd656d615bb1668daba11949bc92c8bcd48211b394c23725019ca229d87",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kementerian Komunikasi dan Digital",
+      "policy_cluster": "Ekonomi Digital & Teknologi",
+      "raw_text": "Sekjen Ismail: Cegah Kejahatan Digital Sebelum Masyarakat Menjadi Korban - Kementerian Komunikasi dan Digital",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnV6UFlVSE9QMUs0b1RGa3laN3BNQXpjVTZxNWcwcFBtUzE0dWNES3d5cDBuVnMyRklOMkhiM3JoX0N2SFpWWkdBLUlDVXhyblBnSnJzZHEzSU4wLU1YVDJabFRlZkgzcUs3X29aa2hnY1ZPWU9WQmxfMDlDcmNhTURuUkFzenEtMklQTm80dVI5WG1MaTJNdW1IR3hDQXEwQVF5eG1FaEYxWjBuWk4xTGZwZXI4OHFjOGRxX3RHV2U?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.65,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Tinggi",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Ekonomi Digital & Teknologi",
+      "published_at": "2026-12-11T04:00:00+00:00"
+    },
+    {
+      "id": 26,
+      "item_hash": "09c5ebea5283d1c987df4f93d65bce7e5d46ab061244ff2ab6c4bc4677874154",
+      "cycle_id": "2026-C01",
+      "collected_date": "2026-12-16",
+      "source_type": "Media",
+      "source_name": "Kaltimtoday.co",
+      "policy_cluster": "Energi, Pertambangan & Lingkungan",
+      "raw_text": "Kementerian ESDM Ungkap 69 Cekungan Migas Indonesia Belum Tergarap, Pemerintah Siapkan Penawaran 60 Blok - Kaltimtoday.co",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaC15MjV0R0prZ1JQb1VjOUl5SThCbll6NzMzTkl5YzVvcF9tanpaMHR3Qk1ZN3hoQWZkRFd1cndyUFdTTEppUnNMS2VKMkFwUU51Z182U0twSEV6bzFUM2VWNldYRXFiQUZCVU1CLVg5T2RZaTdQQk9KaFd5b0dUUzA2MG9GbTN1aGpHZEdhbU5JY1ZIQVZpaXhoT1gzd2c3bFliRlhaYktJclBmM0xBOUJ2ZWRneVpzcnR4YXJTcFNlWl9P?oc=5",
+      "sentiment": "Positif",
+      "sentiment_score": 0.6,
+      "narrative_frame": "Dukungan Inovasi",
+      "urgency_level": "Rendah",
+      "created_at": "2026-12-16T17:24:03.648862+00:00",
+      "cluster": "Energi, Pertambangan & Lingkungan",
+      "published_at": "2026-12-11T00:58:00+00:00"
+    }
+  ]
 }
