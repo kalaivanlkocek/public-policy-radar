@@ -30,6 +30,9 @@ WIB = timezone(timedelta(hours=7))
 PROJECT_START_DATE = datetime(2026, 12, 16, tzinfo=WIB)
 LOOKBACK_DAYS = 6
 GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_FALLBACK_MODEL = "gemini-2.5-flash"
+GEMINI_MAX_RETRIES = 3
+GEMINI_RETRY_DELAY_SECONDS = 10
 GEMINI_BATCH_SIZE = 25
 DASHBOARD_OUTPUT_PATH = "dashboard_data.json"
 CORPUS_LIMIT = 150
@@ -128,7 +131,11 @@ def fetch_google_news_media(
             pub_date_el = item.find("pubDate")
             source_el = item.find("source")
 
-            raw_title = html.unescape(title_el.text.strip()) if title_el is not None and title_el.text else ""
+            raw_title = (
+                html.unescape(title_el.text.strip())
+                if title_el is not None and title_el.text
+                else ""
+            )
             if not raw_title:
                 continue
 
@@ -340,6 +347,63 @@ def build_gemini_response_schema() -> types.Schema:
     )
 
 
+def is_retryable_gemini_error(exc: Exception) -> bool:
+    """Mendeteksi error 503 UNAVAILABLE atau 429 dari Gemini API."""
+    status_code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
+    if status_code in (429, 503):
+        return True
+    err_text = str(exc).upper()
+    return any(
+        marker in err_text
+        for marker in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")
+    )
+
+
+def generate_with_retry(
+    client: genai.Client,
+    model_name: str,
+    prompt: str,
+    schema: types.Schema,
+) -> dict[str, Any] | None:
+    """Memanggil Gemini API dengan retry otomatis 3x (jeda 10 detik) pada error 503/429."""
+    total_attempts = 1 + GEMINI_MAX_RETRIES
+    for attempt in range(1, total_attempts + 1):
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=schema,
+                    temperature=0.1,
+                ),
+            )
+            return json.loads(response.text)
+        except Exception as exc:
+            retryable = is_retryable_gemini_error(exc)
+            if retryable and attempt < total_attempts:
+                logger.warning(
+                    "Model %s mengembalikan error sementara (%s). Menunggu %d detik lalu mencoba ulang (%d/%d)...",
+                    model_name,
+                    exc,
+                    GEMINI_RETRY_DELAY_SECONDS,
+                    attempt,
+                    GEMINI_MAX_RETRIES,
+                )
+                time.sleep(GEMINI_RETRY_DELAY_SECONDS)
+                continue
+
+            logger.error(
+                "Model %s gagal pada percobaan %d/%d: %s",
+                model_name,
+                attempt,
+                total_attempts,
+                exc,
+            )
+            return None
+    return None
+
+
 def classify_batch_with_gemini(
     client: genai.Client, batch_items: list[dict[str, Any]]
 ) -> list[dict[str, Any]]:
@@ -376,30 +440,36 @@ def classify_batch_with_gemini(
     }
 
     try:
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=schema,
-                temperature=0.1,
-            ),
-        )
-        parsed = json.loads(response.text)
-        classified_items = parsed.get("items", [])
-        for entry in classified_items:
-            idx = entry.get("index")
-            if isinstance(idx, int) and 0 <= idx < len(batch_items):
-                score = float(entry.get("sentiment_score", 0.0))
-                score = round(max(-1.0, min(1.0, score)), 2)
-                fallback_map[idx] = {
-                    "sentiment": entry.get("sentiment", "Netral"),
-                    "sentiment_score": score,
-                    "narrative_frame": entry.get("narrative_frame", "Informasi Umum"),
-                    "urgency_level": entry.get("urgency_level", "Rendah"),
-                }
+        parsed = generate_with_retry(client, GEMINI_MODEL, prompt, schema)
+        if parsed is None:
+            logger.warning(
+                "Model utama %s gagal setelah retry. Beralih ke model fallback %s...",
+                GEMINI_MODEL,
+                GEMINI_FALLBACK_MODEL,
+            )
+            parsed = generate_with_retry(client, GEMINI_FALLBACK_MODEL, prompt, schema)
+
+        if parsed is not None:
+            classified_items = parsed.get("items", [])
+            for entry in classified_items:
+                idx = entry.get("index")
+                if isinstance(idx, int) and 0 <= idx < len(batch_items):
+                    score = float(entry.get("sentiment_score", 0.0))
+                    score = round(max(-1.0, min(1.0, score)), 2)
+                    fallback_map[idx] = {
+                        "sentiment": entry.get("sentiment", "Netral"),
+                        "sentiment_score": score,
+                        "narrative_frame": entry.get("narrative_frame", "Informasi Umum"),
+                        "urgency_level": entry.get("urgency_level", "Rendah"),
+                    }
+        else:
+            logger.error(
+                "Model utama (%s) dan fallback (%s) gagal memproses batch. Menggunakan label default.",
+                GEMINI_MODEL,
+                GEMINI_FALLBACK_MODEL,
+            )
     except Exception as exc:
-        logger.error("Gagal memproses batch Gemini API: %s", exc)
+        logger.error("Kesalahan tak terduga saat memproses batch Gemini API: %s", exc)
     finally:
         time.sleep(2)
 
