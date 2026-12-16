@@ -30,10 +30,9 @@ WIB = timezone(timedelta(hours=7))
 PROJECT_START_DATE = datetime(2026, 12, 16, tzinfo=WIB)
 LOOKBACK_DAYS = 6
 GEMINI_MODEL = "gemini-3.5-flash-lite"
-GEMINI_FALLBACK_MODEL = "gemini-2.5-flash"
-GEMINI_MAX_RETRIES = 3
-GEMINI_RETRY_DELAY_SECONDS = 10
-GEMINI_BATCH_SIZE = 25
+GEMINI_MAX_RETRIES = 4
+GEMINI_RETRY_DELAY_SECONDS = 15
+GEMINI_BATCH_SIZE = 10
 DASHBOARD_OUTPUT_PATH = "dashboard_data.json"
 CORPUS_LIMIT = 150
 
@@ -355,7 +354,7 @@ def is_retryable_gemini_error(exc: Exception) -> bool:
     err_text = str(exc).upper()
     return any(
         marker in err_text
-        for marker in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")
+        for marker in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "DEADLINE_EXCEEDED")
     )
 
 
@@ -364,9 +363,11 @@ def generate_with_retry(
     model_name: str,
     prompt: str,
     schema: types.Schema,
+    max_retries: int = GEMINI_MAX_RETRIES,
+    retry_delay: int = GEMINI_RETRY_DELAY_SECONDS,
 ) -> dict[str, Any] | None:
-    """Memanggil Gemini API dengan retry otomatis 3x (jeda 10 detik) pada error 503/429."""
-    total_attempts = 1 + GEMINI_MAX_RETRIES
+    """Memanggil Gemini API dengan retry otomatis (jeda 15 detik) pada error 503/429."""
+    total_attempts = 1 + max_retries
     for attempt in range(1, total_attempts + 1):
         try:
             response = client.models.generate_content(
@@ -386,11 +387,11 @@ def generate_with_retry(
                     "Model %s mengembalikan error sementara (%s). Menunggu %d detik lalu mencoba ulang (%d/%d)...",
                     model_name,
                     exc,
-                    GEMINI_RETRY_DELAY_SECONDS,
+                    retry_delay,
                     attempt,
-                    GEMINI_MAX_RETRIES,
+                    max_retries,
                 )
-                time.sleep(GEMINI_RETRY_DELAY_SECONDS)
+                time.sleep(retry_delay)
                 continue
 
             logger.error(
@@ -404,10 +405,40 @@ def generate_with_retry(
     return None
 
 
+def find_alternative_gemini_models(client: genai.Client) -> list[str]:
+    """Mencari model alternatif secara dinamis lewat client.models.list() yang mengandung 'flash' atau 'hydrogen'."""
+    candidates: list[str] = []
+    try:
+        for model in client.models.list():
+            raw_name = getattr(model, "name", "") or ""
+            clean_name = raw_name.removeprefix("models/").strip()
+            lower_name = clean_name.lower()
+
+            if not clean_name or clean_name == GEMINI_MODEL:
+                continue
+            if "flash" not in lower_name and "hydrogen" not in lower_name:
+                continue
+
+            supported_actions = getattr(model, "supported_actions", None)
+            if supported_actions and "generateContent" not in supported_actions:
+                continue
+
+            # Hindari model non-teks (tts/image/audio-only) jika ada
+            if any(skip in lower_name for skip in ("tts", "image", "native-audio", "live")):
+                continue
+
+            candidates.append(clean_name)
+    except Exception as exc:
+        logger.error("Gagal mengambil daftar model dinamis via client.models.list(): %s", exc)
+
+    logger.info("Kandidat model alternatif ditemukan: %s", candidates)
+    return candidates
+
+
 def classify_batch_with_gemini(
     client: genai.Client, batch_items: list[dict[str, Any]]
 ) -> list[dict[str, Any]]:
-    """Mengklasifikasikan maksimal 25 teks sekaligus menggunakan Gemini Structured Output."""
+    """Mengklasifikasikan maksimal 10 teks sekaligus menggunakan Gemini Structured Output."""
     schema = build_gemini_response_schema()
 
     payload_lines = []
@@ -440,14 +471,35 @@ def classify_batch_with_gemini(
     }
 
     try:
-        parsed = generate_with_retry(client, GEMINI_MODEL, prompt, schema)
+        parsed = generate_with_retry(
+            client,
+            GEMINI_MODEL,
+            prompt,
+            schema,
+            max_retries=GEMINI_MAX_RETRIES,
+            retry_delay=GEMINI_RETRY_DELAY_SECONDS,
+        )
+
         if parsed is None:
             logger.warning(
-                "Model utama %s gagal setelah retry. Beralih ke model fallback %s...",
+                "Model utama %s gagal setelah %d kali retry. Mencari model alternatif via client.models.list()...",
                 GEMINI_MODEL,
-                GEMINI_FALLBACK_MODEL,
+                GEMINI_MAX_RETRIES,
             )
-            parsed = generate_with_retry(client, GEMINI_FALLBACK_MODEL, prompt, schema)
+            alternative_models = find_alternative_gemini_models(client)
+            for alt_model in alternative_models:
+                logger.info("Mencoba model alternatif dinamis: %s", alt_model)
+                parsed = generate_with_retry(
+                    client,
+                    alt_model,
+                    prompt,
+                    schema,
+                    max_retries=1,
+                    retry_delay=GEMINI_RETRY_DELAY_SECONDS,
+                )
+                if parsed is not None:
+                    logger.info("Batch berhasil diproses menggunakan model alternatif: %s", alt_model)
+                    break
 
         if parsed is not None:
             classified_items = parsed.get("items", [])
@@ -464,9 +516,8 @@ def classify_batch_with_gemini(
                     }
         else:
             logger.error(
-                "Model utama (%s) dan fallback (%s) gagal memproses batch. Menggunakan label default.",
+                "Model utama (%s) dan seluruh model alternatif gagal memproses batch. Menggunakan label default.",
                 GEMINI_MODEL,
-                GEMINI_FALLBACK_MODEL,
             )
     except Exception as exc:
         logger.error("Kesalahan tak terduga saat memproses batch Gemini API: %s", exc)
@@ -658,7 +709,7 @@ def main() -> None:
 
     logger.info("Total item unik terkumpul pada siklus ini: %d", len(raw_collected))
 
-    # 2. Klasifikasi batch (25 teks/request) menggunakan Gemini API
+    # 2. Klasifikasi batch (10 teks/request) menggunakan Gemini API
     gemini_client = genai.Client(api_key=gemini_api_key)
     enriched_records: list[dict[str, Any]] = []
 
