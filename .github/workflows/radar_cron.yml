@@ -1,0 +1,49 @@
+name: Public Policy & Regulatory Impact Radar
+
+on:
+  schedule:
+    # Berjalan setiap 6 hari pukul 01:00 UTC (08:00 WIB)
+    - cron: '0 1 */6 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Policy Radar Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python pipeline.py
+
+      - name: Commit and push updated dashboard_data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard_data.json
+          if git diff --staged --quiet; then
+            echo "Tidak ada pembaruan pada dashboard_data.json."
+          else
+            git commit -m "chore(radar): update dashboard_data.json [skip ci]"
+            git push
+          fi
